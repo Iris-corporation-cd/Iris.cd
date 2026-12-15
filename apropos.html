@@ -1,337 +1,207 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>À Propos | IRIS Corporation</title>
-  <meta name="description" content="Agence digitale de référence en RDC. 8 ans d'expérience, 200+ projets réalisés pour des entreprises en RDC.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>À propos | IRIS Corporation</title>
+<meta name="description" content="IRIS Corporation accompagne entreprises, organisations et porteurs de projets en RDC : stratégie, création, sites web et production vidéo.">
+<meta name="theme-color" content="#051630">
+<meta property="og:type" content="website">
+<meta property="og:title" content="À propos | IRIS Corporation">
+<meta property="og:description" content="IRIS Corporation accompagne entreprises, organisations et porteurs de projets en RDC : stratégie, création, sites web et production vidéo.">
+<meta property="og:image" content="https://iris-corporation.com/images/affiche-donnez-des-ailes.jpg">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="iris-scroll-progress" aria-hidden="true"></div>
-
-<!-- Navigation -->
-<nav class="iris-nav">
-  <a href="index.html" class="iris-nav-logo">
-    <div class="iris-nav-logo-box"><span>I</span></div>
-    <div class="iris-nav-logo-text">IRIS</div>
-  </a>
-  <div class="iris-nav-links">
-    <a href="index.html">Accueil</a>
-    <a href="services.html">Services</a>
-    <a href="promo.html" style="color: #e63946; font-weight: 600;">🔥 Promo Sites Web</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="apropos.html" class="active">À Propos</a>
-    <a href="contact.html">Contact</a>
-    <a href="contact.html" class="iris-nav-cta">Demander un devis</a>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header" data-header>
+  <div class="wrap site-header__inner">
+    <a class="logo" href="index.html" aria-label="IRIS Corporation, accueil"><span class="logo__box" aria-hidden="true">I</span><span class="logo__word" aria-hidden="true">R<span class="logo__i">I<svg class="logo__globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.3" fill="none" stroke="currentColor" stroke-width="2.2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M2.7 12h18.6M12 2.7c2.6 2.6 3.9 5.7 3.9 9.3s-1.3 6.7-3.9 9.3M12 2.7C9.4 5.3 8.1 8.4 8.1 12s1.3 6.7 3.9 9.3"/></svg></span>S<span class="logo__corp">.corp</span></span></a>
+    <nav class="nav" aria-label="Navigation principale"><a class="nav__link" href="services.html">Services</a><a class="nav__link" href="studio-video.html">Studio vidéo</a><a class="nav__link" href="portfolio.html">Réalisations</a><a class="nav__link" href="apropos.html" aria-current="page">À propos</a><a class="nav__link" href="contact.html">Contact</a><a class="btn btn--light btn--small" href="contact.html">Demander un devis</a></nav>
+    <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu-mobile" aria-label="Ouvrir le menu"><span></span><span></span></button>
   </div>
-  <button class="iris-nav-mobile-btn" onclick="toggleMobileMenu()" aria-label="Menu">
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-  </button>
-</nav>
-
-<!-- Mobile Menu -->
-<div class="iris-mobile-menu" id="mobileMenu">
-  <button class="iris-mobile-menu-close" onclick="toggleMobileMenu()" aria-label="Fermer">
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-  </button>
-  <a href="index.html" onclick="toggleMobileMenu()">Accueil</a>
-  <a href="services.html" onclick="toggleMobileMenu()">Services</a>
-  <a href="promo.html" onclick="toggleMobileMenu()" style="color: #e63946;">🔥 Promo Sites Web</a>
-  <a href="portfolio.html" onclick="toggleMobileMenu()">Portfolio</a>
-  <a href="apropos.html" onclick="toggleMobileMenu()">À Propos</a>
-  <a href="contact.html" onclick="toggleMobileMenu()">Contact</a>
+</header>
+<div class="mobile-menu" id="menu-mobile" data-mobile-menu>
+  <nav aria-label="Navigation mobile"><a class="mobile-menu__link" href="index.html">Accueil</a><a class="mobile-menu__link" href="services.html">Services</a><a class="mobile-menu__link" href="studio-video.html">Studio vidéo</a><a class="mobile-menu__link" href="portfolio.html">Réalisations</a><a class="mobile-menu__link" href="apropos.html" aria-current="page">À propos</a><a class="mobile-menu__link" href="contact.html">Contact</a></nav>
+  <div class="mobile-menu__foot">
+    <a class="btn btn--whatsapp" href="https://wa.me/243962652198?text=Bonjour%20IRIS%2C%20je%20souhaite%20parler%20de%20mon%20projet." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.69 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg> Écrire sur WhatsApp</a>
+    <a class="btn btn--outline-light" href="contact.html">Demander un devis</a>
+  </div>
 </div>
-
-<!-- About Hero -->
-<section class="about-hero" style="padding-top: 120px;">
-  <div class="about-hero-content">
-    <h1>IRIS Corporation</h1>
-    <p>IRIS Corporation accompagne les entreprises, organisations et porteurs de projets dans leur transformation digitale, avec une approche centrée sur la stratégie, la création et l’impact.</p>
-    <p>Notre ambition est simple : rendre chaque marque plus visible, plus crédible et plus performante grâce au digital.</p>
-    <a href="promo.html" class="iris-btn-primary">Voir notre promo actuelle</a>
-  </div>
-  <div class="about-hero-img">
-    <img loading="eager" decoding="async" src="images/iris-vision.svg" class="iris-about-visual iris-about-visual-1" alt="IRIS Corporation — vision digitale">
-  </div>
-</section>
-
-<!-- Values -->
-<section class="iris-section" style="background: var(--kimi-color-surface-muted);">
-  <h2 class="iris-section-title">Nos engagements</h2>
-  <p class="iris-section-sub">Les principes qui guident chaque projet IRIS</p>
-  <div class="about-values">
-    <div class="about-value iris-reveal"><div class="about-value-num">01</div><div class="about-value-label">Écoute & compréhension</div></div>
-    <div class="about-value iris-reveal"><div class="about-value-num">02</div><div class="about-value-label">Création sur mesure</div></div>
-    <div class="about-value iris-reveal"><div class="about-value-num">03</div><div class="about-value-label">Qualité & performance</div></div>
-    <div class="about-value iris-reveal"><div class="about-value-num">04</div><div class="about-value-label">Accompagnement durable</div></div>
-  </div>
-</section>
-
-<!-- Mission -->
-<section class="iris-section">
-  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center;">
-    <div style="border-radius: 16px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.1);">
-      <img loading="lazy" decoding="async" src="images/iris-mission.svg" style="width: 100%; height: auto; display: block;" class="iris-about-visual iris-about-visual-2" alt="IRIS Corporation — mission et impact digital">
-    </div>
+<main id="contenu">
+<section class="page-hero">
+  <svg class="page-hero__ghost" viewBox="-112 -112 224 224" aria-hidden="true" focusable="false"><defs><clipPath id="boitier-fantome"><circle r="100"/></clipPath></defs><g clip-path="url(#boitier-fantome)"><path d="M20.57 -56.36L56.89 -19.06L335.92 267.55L624.04 142.03L418.62 -95.82Z" fill="rgba(16,44,100,0.28)"/><path d="M56.89 -19.06L50.37 32.60L0.26 429.45L278.04 576.45L335.92 267.55Z" fill="rgba(16,44,100,0.38)"/><path d="M50.37 32.60L5.92 59.71L-335.59 267.96L-277.33 576.79L0.26 429.45Z" fill="rgba(16,44,100,0.48)"/><path d="M5.92 59.71L-42.99 41.85L-418.74 -95.31L-623.87 142.80L-335.59 267.96Z" fill="rgba(16,44,100,0.28)"/><path d="M-42.99 41.85L-59.53 -7.52L-186.57 -386.81L-500.62 -398.73L-418.74 -95.31Z" fill="rgba(16,44,100,0.38)"/><path d="M-59.53 -7.52L-31.24 -51.23L186.09 -387.03L-0.39 -640.00L-186.57 -386.81Z" fill="rgba(16,44,100,0.48)"/><path d="M-31.24 -51.23L20.57 -56.36L418.62 -95.82L500.13 -399.34L186.09 -387.03Z" fill="rgba(16,44,100,0.28)"/><g fill="none" stroke="rgba(123,185,244,.34)" stroke-width="1"><path d="M56.89 -19.06L335.92 267.55" vector-effect="non-scaling-stroke"/><path d="M50.37 32.60L0.26 429.45" vector-effect="non-scaling-stroke"/><path d="M5.92 59.71L-335.59 267.96" vector-effect="non-scaling-stroke"/><path d="M-42.99 41.85L-418.74 -95.31" vector-effect="non-scaling-stroke"/><path d="M-59.53 -7.52L-186.57 -386.81" vector-effect="non-scaling-stroke"/><path d="M-31.24 -51.23L186.09 -387.03" vector-effect="non-scaling-stroke"/><path d="M20.57 -56.36L418.62 -95.82" vector-effect="non-scaling-stroke"/><path d="M20.57 -56.36L56.89 -19.06L50.37 32.60L5.92 59.71L-42.99 41.85L-59.53 -7.52L-31.24 -51.23Z" vector-effect="non-scaling-stroke"/></g></g><circle r="100" fill="none" stroke="rgba(123,185,244,.32)" stroke-width="1" vector-effect="non-scaling-stroke"/><circle r="104" fill="none" stroke="rgba(123,185,244,.16)" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
+  <div class="wrap about-hero">
     <div>
-      <h2 style="font-size: 32px; font-weight: 600; margin-bottom: 16px;">Notre mission</h2>
-      <p style="font-size: 16px; color: var(--kimi-color-text-secondary); line-height: 1.7; margin-bottom: 20px;">Démocratiser l'accès aux solutions digitales de qualité pour les entreprises en RDC. Nous voulons que chaque PME, startup et grande entreprise en RDC puisse compter sur un partenaire technologique fiable et compétent.</p>
-      <p style="font-size: 16px; color: var(--kimi-color-text-secondary); line-height: 1.7; margin-bottom: 20px;">Notre approche combine créativité, rigueur technique et compréhension du contexte local. Nous ne livrons pas juste du code — nous livrons des solutions qui fonctionnent pour vous.</p>
-      <div style="display: flex; gap: 16px; flex-wrap: wrap;">
-        <div style="padding: 16px 24px; background: rgba(58,155,216,0.1); border-radius: 10px; text-align: center;">
-          <div style="font-size: 24px; font-weight: 700; color: #3A9BD8;">150+</div>
-          <div style="font-size: 12px; color: var(--kimi-color-text-tertiary);">Sites web créés</div>
-        </div>
-        <div style="padding: 16px 24px; background: rgba(58,155,216,0.1); border-radius: 10px; text-align: center;">
-          <div style="font-size: 24px; font-weight: 700; color: #3A9BD8;">50+</div>
-          <div style="font-size: 12px; color: var(--kimi-color-text-tertiary);">Apps mobiles</div>
-        </div>
-        <div style="padding: 16px 24px; background: rgba(58,155,216,0.1); border-radius: 10px; text-align: center;">
-          <div style="font-size: 24px; font-weight: 700; color: #3A9BD8;">3</div>
-          <div style="font-size: 12px; color: var(--kimi-color-text-tertiary);">Villes couvertes</div>
-        </div>
+      <h1>Rendre chaque marque plus visible.</h1>
+      <p class="page-hero__lead">IRIS Corporation accompagne les entreprises, organisations et porteurs de projets dans leur transformation digitale, avec une approche centrée sur la stratégie, la création et l’impact.</p>
+      <p class="page-hero__lead">Notre ambition est simple : rendre chaque marque plus visible, plus crédible et plus performante grâce au digital.</p>
+      <div class="actions">
+        <a class="btn btn--light" href="services.html">Découvrir nos services</a>
+        <a class="btn btn--outline-light" href="portfolio.html">Voir nos réalisations</a>
       </div>
+    </div>
+    <figure class="about-hero__photo">
+      <img src="images/innovations-days.jpeg" alt="Un membre de l’équipe IRIS devant l’affiche d’Innovations Days" width="1350" height="1800" loading="eager" decoding="async">
+      <figcaption>IRIS à Innovations Days.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title">Nos engagements</h2>
+      <p class="section-intro">Les principes qui guident chaque projet IRIS.</p>
+    </div>
+    <div class="values">
+      <div class="value"><h3>Écoute et compréhension</h3><p>Nous partons de votre activité, de vos clients et de vos objectifs.</p></div>
+      <div class="value"><h3>Création sur mesure</h3><p>Chaque projet est conçu pour votre image et pour votre marché.</p></div>
+      <div class="value"><h3>Qualité et performance</h3><p>Des réalisations soignées, rapides et fiables, même sur réseau mobile.</p></div>
+      <div class="value"><h3>Accompagnement durable</h3><p>Un interlocuteur qui vous guide de l’idée à la mise en ligne, et après.</p></div>
     </div>
   </div>
 </section>
 
-<!-- Visionnaires -->
-<section class="iris-section visionary-section" style="background: var(--kimi-color-surface-muted);">
-  <h2 class="iris-section-title">Nos visionnaires</h2>
-  <p class="iris-section-sub">Les fondateurs qui portent la vision d’IRIS Corporation</p>
-  <div class="visionaries-grid">
-    <div class="visionary-profile iris-reveal">
-      <img loading="lazy" decoding="async" src="images/jephte-kazadi.jpg" alt="Jephte Kazadi, visionnaire IRIS Corporation" class="visionary-photo">
-      <div>
-        <span class="role">LE VISIONNAIRE</span>
-        <h2>Jephte Kazadi</h2>
-        <p>Une vision tournée vers l’innovation, la créativité et la transformation digitale. Jephte Kazadi porte la vision d’IRIS Corporation RDC : créer des solutions digitales utiles, élégantes et pensées pour produire un véritable impact.</p>
-        <div class="signature">Jephte Kazadi</div>
-      </div>
-    </div>
-    <div class="visionary-profile iris-reveal">
-      <img loading="lazy" decoding="async" src="images/heruane-kabunda.jpeg" alt="Heruane Kabunda, visionnaire IRIS Corporation" class="visionary-photo">
-      <div>
-        <span class="role">LE VISIONNAIRE</span>
-        <h2>Heruane Kabunda</h2>
-        <p>Une vision complémentaire, portée par l’exigence et le sens du détail. Heruane Kabunda accompagne IRIS Corporation RDC dans la construction de solutions digitales solides et durables pour ses clients.</p>
-        <div class="signature">Heruane Kabunda</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Actualités -->
-<section class="iris-section">
-  <h2 class="iris-section-title">Actualités & vie de l'équipe</h2>
-  <p class="iris-section-sub">Ce qui se passe chez IRIS Corporation</p>
-  <div class="iris-portfolio-grid">
-    <div class="iris-portfolio-card iris-reveal" style="grid-column: 1 / -1;">
-      <div class="iris-portfolio-img news-feature-img portfolio-feature-gallery">
-        <img loading="lazy" decoding="async" src="images/innovations-days.jpeg" alt="IRIS Corporation à Innovations Days">
-        <div class="iris-video-facade" style="background-image:url('images/poster-innovations-2.jpg')" data-src="videos/innovations-days-2.mp4" onclick="irisPlayVideo(this)">
-          <div class="iris-video-play">▶</div>
-        </div>
-        <div class="iris-video-facade" style="background-image:url('images/poster-innovations-1.jpg')" data-src="videos/innovations-days-1.mp4" onclick="irisPlayVideo(this)">
-          <div class="iris-video-play">▶</div>
-        </div>
-      </div>
-      <div class="iris-portfolio-info">
-        <h4>Innovations Days</h4>
-        <p>IRIS a participé à Innovations Days, un événement dédié à l'innovation et aux nouvelles technologies.</p>
-        <div class="iris-portfolio-tags"><span class="iris-tag">Événement</span><span class="iris-tag">Innovation</span></div>
-      </div>
-    </div>
-
-    <div class="iris-portfolio-card iris-reveal" style="grid-column: 1 / -1;">
-      <div class="iris-portfolio-img news-feature-img">
-        <div class="iris-video-facade" style="background-image:url('images/africa-tech-invest.jpeg')" data-src="videos/africa-tech-invest.mp4" onclick="irisPlayVideo(this)">
-          <div class="iris-video-play">▶</div>
-        </div>
-      </div>
-      <div class="iris-portfolio-info">
-        <h4>Africa Tech Invest 2024</h4>
-        <p>IRIS a participé à Africa Tech Invest 2024, un rendez-vous majeur de l'innovation et des technologies en Afrique.</p>
-        <div class="iris-portfolio-tags"><span class="iris-tag">Événement</span><span class="iris-tag">Networking</span></div>
-      </div>
-    </div>
-
-    <div class="iris-portfolio-card iris-reveal">
-      <div class="iris-portfolio-img">
-        <div class="iris-video-facade" style="background-image:url('images/poster-catalogue.jpg')" data-src="videos/nouveau-catalogue.mp4" onclick="irisPlayVideo(this)">
-          <div class="iris-video-play">▶</div>
-        </div>
-      </div>
-      <div class="iris-portfolio-info">
-        <h4>Notre nouveau catalogue</h4>
-        <p>Découvrez le tout nouveau catalogue de services IRIS Corporation.</p>
-        <div class="iris-portfolio-tags"><span class="iris-tag">Catalogue</span></div>
-      </div>
-    </div>
-
-    <div class="iris-portfolio-card iris-reveal">
-      <div class="iris-portfolio-img">
-        <div class="iris-video-facade" style="background-image:url('images/poster-coulisses.jpg')" data-src="videos/coulisses-tournage.mp4" onclick="irisPlayVideo(this)">
-          <div class="iris-video-play">▶</div>
-        </div>
-      </div>
-      <div class="iris-portfolio-info">
-        <h4>En coulisses</h4>
-        <p>Un aperçu du travail de l'équipe IRIS sur le terrain, caméra en main.</p>
-        <div class="iris-portfolio-tags"><span class="iris-tag">Coulisses</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Paiement -->
-<section class="iris-section">
-  <div class="payment-trust payment-trust-large iris-reveal">
-    <div class="payment-trust-icon">✓</div>
+<section class="section section--glace">
+  <div class="wrap mission">
+    <h2 class="section-title">Notre mission</h2>
     <div>
-      <span class="payment-trust-kicker">ENGAGEMENT IRIS</span>
-      <h2>Vous appréciez d’abord, vous payez ensuite.</h2>
-      <p>Le paiement intervient <strong>après la livraison du site</strong>. Vous avez ainsi la possibilité d’apprécier le résultat avant de payer quoi que ce soit.</p>
+      <p class="mission__lead">Démocratiser l’accès aux solutions digitales de qualité pour les entreprises en RDC, pour que chaque PME, startup et grande entreprise puisse compter sur un partenaire technologique fiable et compétent.</p>
+      <p>Notre approche combine créativité, rigueur technique et compréhension du contexte local. Nous ne livrons pas seulement du code : nous livrons des solutions qui fonctionnent pour vous.</p>
+      <ul class="figures">
+        <li><strong>150+</strong>sites web créés</li>
+        <li><strong>50+</strong>applications mobiles</li>
+        <li><strong>3</strong>villes couvertes</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="iris-section" style="text-align: center; background: linear-gradient(135deg, #1a5f9e 0%, #3A9BD8 100%); color: white; border-radius: 24px; margin: 40px auto; max-width: 1100px;">
-  <h2 style="font-size: 32px; font-weight: 600; margin-bottom: 16px;">Travaillons ensemble</h2>
-  <p style="font-size: 18px; opacity: 0.9; max-width: 600px; margin: 0 auto 32px;">Nous sommes prêts à transformer votre vision en réalité digitale.</p>
-  <a href="contact.html" class="iris-btn-gold">Nous contacter</a>
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title">Les visionnaires d’IRIS</h2>
+      <p class="section-intro">Les fondateurs qui portent la vision d’IRIS Corporation.</p>
+    </div>
+    <div class="founders">
+      <article class="founder">
+        <img src="images/jephte-kazadi-portrait.jpg" alt="Portrait de Jephte Kazadi" width="563" height="704" loading="lazy" decoding="async">
+        <div>
+          <h3>Jephte Kazadi</h3>
+          <p class="founder__role">Visionnaire</p>
+          <p class="founder__text">Une vision tournée vers l’innovation, la créativité et la transformation digitale. Jephte Kazadi porte la vision d’IRIS Corporation RDC : créer des solutions digitales utiles, élégantes et pensées pour produire un véritable impact.</p>
+        </div>
+      </article>
+      <article class="founder">
+        <img src="images/heruane-kabunda.jpeg" alt="Portrait de Heruane Kabunda" width="525" height="700" loading="lazy" decoding="async">
+        <div>
+          <h3>Heruane Kabunda</h3>
+          <p class="founder__role">Visionnaire</p>
+          <p class="founder__text">Une vision complémentaire, portée par l’exigence et le sens du détail. Heruane Kabunda accompagne IRIS Corporation RDC dans la construction de solutions digitales solides et durables pour ses clients.</p>
+        </div>
+      </article>
+    </div>
+  </div>
 </section>
 
-<a class="whatsapp-float" href="https://wa.me/243962652198" target="_blank" rel="noopener" aria-label="Contacter IRIS sur WhatsApp"><span>◔</span><b>WhatsApp</b></a>
+<section class="section section--glace">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="section-title">Actualités et vie de l’équipe</h2>
+      <p class="section-intro">Ce qui se passe chez IRIS Corporation.</p>
+    </div>
+    <div class="news">
+      <article class="news__item news__item--wide">
+        <div class="news__pair">
+          <div class="work__media work__media--portrait">
+            <img src="images/poster-innovations-1.jpg" alt="" width="360" height="640" loading="lazy" decoding="async">
+            <button class="play" type="button" data-video="videos/innovations-days-1.mp4" data-poster="images/poster-innovations-1.jpg" data-title="IRIS à Innovations Days" aria-label="Lire la première vidéo d’Innovations Days, 8 secondes"><span class="play__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10.04-6.4a1 1 0 0 0 0-1.7L9.53 4.75A1 1 0 0 0 8 5.6z"/></svg></span><span class="play__time">0:08</span></button>
+          </div>
+          <div class="work__media work__media--portrait">
+            <img src="images/poster-innovations-2.jpg" alt="" width="360" height="640" loading="lazy" decoding="async">
+            <button class="play" type="button" data-video="videos/innovations-days-2.mp4" data-poster="images/poster-innovations-2.jpg" data-title="IRIS à Innovations Days" aria-label="Lire la deuxième vidéo d’Innovations Days, 22 secondes"><span class="play__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10.04-6.4a1 1 0 0 0 0-1.7L9.53 4.75A1 1 0 0 0 8 5.6z"/></svg></span><span class="play__time">0:22</span></button>
+          </div>
+        </div>
+        <div>
+          <h3>Innovations Days</h3>
+          <p>IRIS a participé à Innovations Days, un événement dédié à l’innovation et aux nouvelles technologies.</p>
+        </div>
+      </article>
+      <article class="news__item">
+        <div class="work__media work__media--portrait">
+          <img src="images/africa-tech-invest.jpeg" alt="" width="750" height="1000" loading="lazy" decoding="async">
+          <button class="play" type="button" data-video="videos/africa-tech-invest.mp4" data-poster="images/africa-tech-invest.jpeg" data-title="IRIS à Africa Tech Invest 2024" aria-label="Lire la vidéo d’Africa Tech Invest 2024, 20 secondes"><span class="play__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10.04-6.4a1 1 0 0 0 0-1.7L9.53 4.75A1 1 0 0 0 8 5.6z"/></svg></span><span class="play__time">0:20</span></button>
+        </div>
+        <div><h3>Africa Tech Invest 2024</h3><p>IRIS a participé à Africa Tech Invest 2024, un rendez-vous majeur de l’innovation et des technologies en Afrique.</p></div>
+      </article>
+      <article class="news__item">
+        <div class="work__media work__media--portrait">
+          <img src="images/poster-catalogue.jpg" alt="" width="480" height="848" loading="lazy" decoding="async">
+          <button class="play" type="button" data-video="videos/nouveau-catalogue.mp4" data-poster="images/poster-catalogue.jpg" data-title="Le catalogue de services IRIS" aria-label="Lire la vidéo du catalogue, 14 secondes"><span class="play__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10.04-6.4a1 1 0 0 0 0-1.7L9.53 4.75A1 1 0 0 0 8 5.6z"/></svg></span><span class="play__time">0:14</span></button>
+        </div>
+        <div><h3>Notre nouveau catalogue</h3><p>Découvrez le nouveau catalogue de services d’IRIS Corporation.</p></div>
+      </article>
+      <article class="news__item">
+        <div class="work__media work__media--portrait">
+          <img src="images/poster-coulisses.jpg" alt="" width="480" height="848" loading="lazy" decoding="async">
+          <button class="play" type="button" data-video="videos/coulisses-tournage.mp4" data-poster="images/poster-coulisses.jpg" data-title="En coulisses d’un tournage IRIS" aria-label="Lire la vidéo des coulisses, 18 secondes"><span class="play__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10.04-6.4a1 1 0 0 0 0-1.7L9.53 4.75A1 1 0 0 0 8 5.6z"/></svg></span><span class="play__time">0:18</span></button>
+        </div>
+        <div><h3>En coulisses</h3><p>Un aperçu du travail de l’équipe IRIS sur le terrain, caméra en main.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
 
-<!-- Footer -->
-<footer class="iris-footer">
-  <div class="iris-footer-logo">
-    <div class="iris-footer-logo-box"><span>I</span></div>
-    <div class="iris-footer-logo-text">IRIS Corporation RDC</div>
+<section class="section section--dark">
+  <div class="wrap finale">
+    <div>
+      <h2 class="finale__title">Travaillons ensemble.</h2>
+      <p class="finale__text">Nous sommes prêts à transformer votre vision en réalité digitale.</p>
+      <div class="actions">
+        <a class="btn btn--whatsapp" href="https://wa.me/243962652198?text=Bonjour%20IRIS%2C%20je%20souhaite%20parler%20de%20mon%20projet." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.69 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg> Écrire sur WhatsApp</a>
+        <a class="btn btn--outline-light" href="contact.html">Nous contacter</a>
+      </div>
+    </div>
   </div>
-  <div class="iris-footer-links">
-    <a href="index.html">Accueil</a>
-    <a href="services.html">Services</a>
-    <a href="promo.html">Promo</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="apropos.html">À Propos</a>
-    <a href="contact.html">Contact</a>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="IRIS Corporation, accueil"><span class="logo__box" aria-hidden="true">I</span><span class="logo__word" aria-hidden="true">R<span class="logo__i">I<svg class="logo__globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.3" fill="none" stroke="currentColor" stroke-width="2.2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M2.7 12h18.6M12 2.7c2.6 2.6 3.9 5.7 3.9 9.3s-1.3 6.7-3.9 9.3M12 2.7C9.4 5.3 8.1 8.4 8.1 12s1.3 6.7 3.9 9.3"/></svg></span>S<span class="logo__corp">.corp</span></span></a>
+        <p class="footer__tagline">Plus visible. Plus crédible. Plus digital.<br>Agence digitale et studio vidéo à Kinshasa, RDC.</p>
+      </div>
+      <div>
+        <h2 class="footer__heading">Le site</h2>
+        <ul class="footer__list">
+          <li><a href="services.html">Services</a></li><li><a href="studio-video.html">Studio vidéo</a></li><li><a href="portfolio.html">Réalisations</a></li><li><a href="apropos.html">À propos</a></li><li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer__heading">Nous joindre</h2>
+        <ul class="footer__list">
+          <li><a href="https://wa.me/243962652198?text=Bonjour%20IRIS%2C%20je%20souhaite%20parler%20de%20mon%20projet." target="_blank" rel="noopener">WhatsApp : +243 962 652 198</a></li>
+          <li><a href="mailto:iriscorporation13@gmail.com">iriscorporation13@gmail.com</a></li>
+          <li><a href="https://www.tiktok.com/@iriscorporation13" target="_blank" rel="noopener">TikTok : @iriscorporation13</a></li>
+          <li>Boulevard du 30 Juin, Immeuble Kimpoko, 3e niveau, Kinshasa</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 IRIS Corporation RDC. Tous droits réservés.</span><span>iris-corporation.com</span></div>
   </div>
-  <div class="iris-footer-copy">© 2026 IRIS Corporation RDC. Tous droits réservés.</div>
 </footer>
-
-<script>
-  function irisPlayVideo(facade) {
-    const src = facade.dataset.src;
-    const video = document.createElement('video');
-    video.src = src;
-    video.controls = true;
-    video.autoplay = true;
-    video.playsInline = true;
-    video.style.width = '100%';
-    video.style.height = '100%';
-    video.style.objectFit = 'cover';
-    video.style.display = 'block';
-    facade.replaceWith(video);
-    video.play().catch(() => {});
-  }
-  function toggleMobileMenu() {
-    const menu = document.getElementById('mobileMenu');
-    menu.classList.toggle('active');
-  }
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); } });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.iris-reveal').forEach(el => observer.observe(el));
-</script>
-
-
-<script>
-(function(){
-  const root=document.documentElement;
-  const progress=document.querySelector('.iris-scroll-progress');
-  const nav=document.querySelector('.iris-nav');
-
-  function onScroll(){
-    const max=document.documentElement.scrollHeight-window.innerHeight;
-    const pct=max>0?(window.scrollY/max)*100:0;
-    if(progress) progress.style.width=pct+'%';
-    if(nav) nav.classList.toggle('scrolled',window.scrollY>18);
-  }
-  onScroll();
-  window.addEventListener('scroll',onScroll,{passive:true});
-
-  window.addEventListener('pointermove',function(e){
-    root.style.setProperty('--mx',e.clientX+'px');
-    root.style.setProperty('--my',e.clientY+'px');
-  },{passive:true});
-
-  document.querySelectorAll('.iris-service-card,.why-card,.iris-portfolio-card').forEach(function(card){
-    card.addEventListener('pointermove',function(e){
-      if(window.matchMedia('(max-width: 768px)').matches) return;
-      const r=card.getBoundingClientRect();
-      const x=(e.clientX-r.left)/r.width-.5;
-      const y=(e.clientY-r.top)/r.height-.5;
-      card.style.transform='translateY(-8px) perspective(900px) rotateX('+(-y*2.2)+'deg) rotateY('+(x*2.2)+'deg)';
-    });
-    card.addEventListener('pointerleave',function(){
-      card.style.transform='';
-    });
-  });
-})();
-</script>
-
-
-<script>
-(()=> {
- const body=document.body;
- const progress=document.createElement('div'); progress.className='iris-progress'; body.appendChild(progress);
- const cursor=document.createElement('div'); cursor.className='iris-cursor'; body.appendChild(cursor);
- const dot=document.createElement('div'); dot.className='iris-cursor-dot'; body.appendChild(dot);
- body.classList.add('iris-ready');
-
- let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my;
- addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
- function tick(){
-   cx += (mx-cx)*.16; cy += (my-cy)*.16;
-   cursor.style.left=cx+'px'; cursor.style.top=cy+'px';
-   dot.style.left=mx+'px'; dot.style.top=my+'px';
-   requestAnimationFrame(tick);
- }
- tick();
-
- function updateProgress(){
-   const h=document.documentElement, max=h.scrollHeight-innerHeight;
-   progress.style.width=(max>0?(scrollY/max*100):0)+'%';
- }
- addEventListener('scroll',updateProgress,{passive:true}); updateProgress();
-
- const io=new IntersectionObserver(es=>es.forEach(e=>{
-   if(e.isIntersecting){e.target.classList.add('iris-visible');io.unobserve(e.target)}
- }),{threshold:.12});
- document.querySelectorAll('section,article,.card,.service-card,.portfolio-item,.project-card,.feature,.hero-content,.hero-image').forEach((el,i)=>{
-   el.classList.add('iris-reveal');
-   el.style.transitionDelay=Math.min(i*35,280)+'ms';
-   io.observe(el);
- });
-
- document.querySelectorAll('a,button,[role="button"]').forEach(el=>{
-   el.addEventListener('mouseenter',()=>{cursor.style.transform='translate(-50%,-50%) scale(1.65)';cursor.style.borderColor='rgba(255,255,255,.85)'});
-   el.addEventListener('mouseleave',()=>{cursor.style.transform='translate(-50%,-50%) scale(1)';cursor.style.borderColor='rgba(255,255,255,.55)'});
- });
-
- document.querySelectorAll('.iris-magnetic').forEach(el=>{
-   el.addEventListener('mousemove',e=>{
-     const r=el.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;
-     el.style.transform=`translate(${x*10}px,${y*10}px)`;
-   });
-   el.addEventListener('mouseleave',()=>el.style.transform='');
- });
-})();
-</script>
-
+<a class="wa-float" href="https://wa.me/243962652198?text=Bonjour%20IRIS%2C%20je%20souhaite%20parler%20de%20mon%20projet." target="_blank" rel="noopener" aria-label="Écrire à IRIS sur WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.69 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg><span>WhatsApp</span></a>
+<dialog class="video-modal" data-video-modal aria-label="Vidéo">
+  <div class="video-modal__frame">
+    <button class="video-modal__close" type="button" data-close aria-label="Fermer la vidéo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <video controls playsinline preload="none"></video>
+  </div>
+</dialog>
+<script src="main.js" defer></script>
 </body>
 </html>

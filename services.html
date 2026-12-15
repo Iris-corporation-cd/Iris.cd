@@ -1,226 +1,204 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nos Services | IRIS Corporation</title>
-  <meta name="description" content="Services digitaux complets en RDC : création de sites web, applications mobiles, marketing digital, design UI/UX à Kinshasa.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nos services | IRIS Corporation</title>
+<meta name="description" content="Production vidéo, création de sites web, applications mobiles, marketing digital, design et SEO à Kinshasa, par IRIS Corporation.">
+<meta name="theme-color" content="#051630">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nos services | IRIS Corporation">
+<meta property="og:description" content="Production vidéo, création de sites web, applications mobiles, marketing digital, design et SEO à Kinshasa, par IRIS Corporation.">
+<meta property="og:image" content="https://iris-corporation.com/images/affiche-donnez-des-ailes.jpg">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<div class="iris-scroll-progress" aria-hidden="true"></div>
-
-<!-- Navigation -->
-<nav class="iris-nav">
-  <a href="index.html" class="iris-nav-logo">
-    <div class="iris-nav-logo-box"><span>I</span></div>
-    <div class="iris-nav-logo-text">IRIS</div>
-  </a>
-  <div class="iris-nav-links">
-    <a href="index.html">Accueil</a>
-    <a href="services.html" class="active">Services</a>
-    <a href="promo.html" style="color: #e63946; font-weight: 600;">🔥 Promo Sites Web</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="apropos.html">À Propos</a>
-    <a href="contact.html">Contact</a>
-    <a href="contact.html" class="iris-nav-cta">Demander un devis</a>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header" data-header>
+  <div class="wrap site-header__inner">
+    <a class="logo" href="index.html" aria-label="IRIS Corporation, accueil"><span class="logo__box" aria-hidden="true">I</span><span class="logo__word" aria-hidden="true">R<span class="logo__i">I<svg class="logo__globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.3" fill="none" stroke="currentColor" stroke-width="2.2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M2.7 12h18.6M12 2.7c2.6 2.6 3.9 5.7 3.9 9.3s-1.3 6.7-3.9 9.3M12 2.7C9.4 5.3 8.1 8.4 8.1 12s1.3 6.7 3.9 9.3"/></svg></span>S<span class="logo__corp">.corp</span></span></a>
+    <nav class="nav" aria-label="Navigation principale"><a class="nav__link" href="services.html" aria-current="page">Services</a><a class="nav__link" href="studio-video.html">Studio vidéo</a><a class="nav__link" href="portfolio.html">Réalisations</a><a class="nav__link" href="apropos.html">À propos</a><a class="nav__link" href="contact.html">Contact</a><a class="btn btn--light btn--small" href="contact.html">Demander un devis</a></nav>
+    <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="menu-mobile" aria-label="Ouvrir le menu"><span></span><span></span></button>
   </div>
-  <button class="iris-nav-mobile-btn" onclick="toggleMobileMenu()" aria-label="Menu">
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-  </button>
-</nav>
-
-<!-- Mobile Menu -->
-<div class="iris-mobile-menu" id="mobileMenu">
-  <button class="iris-mobile-menu-close" onclick="toggleMobileMenu()" aria-label="Fermer">
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-  </button>
-  <a href="index.html" onclick="toggleMobileMenu()">Accueil</a>
-  <a href="services.html" onclick="toggleMobileMenu()">Services</a>
-  <a href="promo.html" onclick="toggleMobileMenu()" style="color: #e63946;">🔥 Promo Sites Web</a>
-  <a href="portfolio.html" onclick="toggleMobileMenu()">Portfolio</a>
-  <a href="apropos.html" onclick="toggleMobileMenu()">À Propos</a>
-  <a href="contact.html" onclick="toggleMobileMenu()">Contact</a>
+</header>
+<div class="mobile-menu" id="menu-mobile" data-mobile-menu>
+  <nav aria-label="Navigation mobile"><a class="mobile-menu__link" href="index.html">Accueil</a><a class="mobile-menu__link" href="services.html" aria-current="page">Services</a><a class="mobile-menu__link" href="studio-video.html">Studio vidéo</a><a class="mobile-menu__link" href="portfolio.html">Réalisations</a><a class="mobile-menu__link" href="apropos.html">À propos</a><a class="mobile-menu__link" href="contact.html">Contact</a></nav>
+  <div class="mobile-menu__foot">
+    <a class="btn btn--whatsapp" href="https://wa.me/243962652198?text=Bonjour%20IRIS%2C%20je%20souhaite%20parler%20de%20mon%20projet." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.69 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg> Écrire sur WhatsApp</a>
+    <a class="btn btn--outline-light" href="contact.html">Demander un devis</a>
+  </div>
 </div>
-
-<!-- Hero -->
-<section class="iris-hero" style="padding-top: 120px;">
-  <h1>Nos <span>Services</span></h1>
-  <p class="iris-hero-sub">Des solutions digitales complètes et adaptées au marché en RDC. De la stratégie à l'exécution, nous vous accompagnons à chaque étape.</p>
+<main id="contenu">
+<section class="page-hero">
+  <svg class="page-hero__ghost" viewBox="-112 -112 224 224" aria-hidden="true" focusable="false"><defs><clipPath id="boitier-fantome"><circle r="100"/></clipPath></defs><g clip-path="url(#boitier-fantome)"><path d="M20.57 -56.36L56.89 -19.06L335.92 267.55L624.04 142.03L418.62 -95.82Z" fill="rgba(16,44,100,0.28)"/><path d="M56.89 -19.06L50.37 32.60L0.26 429.45L278.04 576.45L335.92 267.55Z" fill="rgba(16,44,100,0.38)"/><path d="M50.37 32.60L5.92 59.71L-335.59 267.96L-277.33 576.79L0.26 429.45Z" fill="rgba(16,44,100,0.48)"/><path d="M5.92 59.71L-42.99 41.85L-418.74 -95.31L-623.87 142.80L-335.59 267.96Z" fill="rgba(16,44,100,0.28)"/><path d="M-42.99 41.85L-59.53 -7.52L-186.57 -386.81L-500.62 -398.73L-418.74 -95.31Z" fill="rgba(16,44,100,0.38)"/><path d="M-59.53 -7.52L-31.24 -51.23L186.09 -387.03L-0.39 -640.00L-186.57 -386.81Z" fill="rgba(16,44,100,0.48)"/><path d="M-31.24 -51.23L20.57 -56.36L418.62 -95.82L500.13 -399.34L186.09 -387.03Z" fill="rgba(16,44,100,0.28)"/><g fill="none" stroke="rgba(123,185,244,.34)" stroke-width="1"><path d="M56.89 -19.06L335.92 267.55" vector-effect="non-scaling-stroke"/><path d="M50.37 32.60L0.26 429.45" vector-effect="non-scaling-stroke"/><path d="M5.92 59.71L-335.59 267.96" vector-effect="non-scaling-stroke"/><path d="M-42.99 41.85L-418.74 -95.31" vector-effect="non-scaling-stroke"/><path d="M-59.53 -7.52L-186.57 -386.81" vector-effect="non-scaling-stroke"/><path d="M-31.24 -51.23L186.09 -387.03" vector-effect="non-scaling-stroke"/><path d="M20.57 -56.36L418.62 -95.82" vector-effect="non-scaling-stroke"/><path d="M20.57 -56.36L56.89 -19.06L50.37 32.60L5.92 59.71L-42.99 41.85L-59.53 -7.52L-31.24 -51.23Z" vector-effect="non-scaling-stroke"/></g></g><circle r="100" fill="none" stroke="rgba(123,185,244,.32)" stroke-width="1" vector-effect="non-scaling-stroke"/><circle r="104" fill="none" stroke="rgba(123,185,244,.16)" stroke-width="1" vector-effect="non-scaling-stroke"/></svg>
+  <div class="wrap">
+    <h1>Nos services</h1>
+    <p class="page-hero__lead">De la vidéo qui fait parler de vous au site qui vous fait trouver : tout ce qu’il faut pour être vu en RDC, au même endroit.</p>
+  </div>
 </section>
 
-<!-- Services Grid -->
-<section class="iris-section">
-  <div class="iris-services-grid">
-    <div class="iris-service-card iris-reveal">
-      <div class="iris-service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 3h16v15H5v-13H4zm1 2v12h14V5H5z" fill="currentColor"/><path d="M7 8h10v1H7zm0 3h10v1H7zm0 3h6v1H7z" fill="currentColor"/></svg></div>
-      <h3>Création de Sites Web <span class="promo-tag">EN PROMO</span></h3>
-      <p>Sites vitrines, e-commerce, plateformes SaaS et applications web progressives. Technologies modernes, design responsive et optimisation pour le marché en RDC. À partir de 199$ en ce moment !</p>
+<section class="section section--dark" id="video">
+  <div class="wrap studio">
+    <div>
+      <h2 class="section-title">Production vidéo</h2>
+      <p class="section-intro">Nous écrivons, filmons, animons et montons des vidéos pour votre entreprise, votre projet ou votre établissement, prêtes à publier sur votre site et vos réseaux.</p>
+      <ul class="checklist checklist--dark">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Vidéos de présentation</strong><span>Entreprise, projet ou établissement, en une à deux minutes.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Publicités et vidéos promotionnelles</strong><span>Lancements, produits, événements.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Motion design et vidéos explicatives</strong><span>Animation, textes et voix off.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Formats réseaux sociaux</strong><span>Reels, TikTok, statuts WhatsApp et affiches animées.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Tournage et montage</strong><span>Prise de vue, interviews, musique et sous-titres.</span></div></li>
+      </ul>
+      <div class="section-foot">
+        <a class="btn btn--light" href="studio-video.html">Découvrir le studio vidéo</a>
+        <a class="btn btn--outline-light" href="https://wa.me/243962652198?text=Bonjour%20IRIS%2C%20je%20souhaite%20r%C3%A9aliser%20une%20vid%C3%A9o." target="_blank" rel="noopener">Demander une vidéo</a>
+      </div>
     </div>
-    <div class="iris-service-card iris-reveal">
-      <div class="iris-service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z" fill="currentColor"/></svg></div>
-      <h3>Applications Mobiles</h3>
-      <p>Conception et développement d'applications iOS et Android natives ou cross-platform. Intégration paiement mobile (M-Pesa, Airtel Money, Orange Money) pour le marché en RDC.</p>
-    </div>
-    <div class="iris-service-card iris-reveal">
-      <div class="iris-service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/></svg></div>
-      <h3>Design UI/UX</h3>
-      <p>Interfaces intuitives et esthétiques adaptées aux usages locaux. Prototypes interactifs, design systems et audits d'expérience utilisateur pour des produits remarquables.</p>
-    </div>
-    <div class="iris-service-card iris-reveal">
-      <div class="iris-service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/></svg></div>
-      <h3>Marketing Digital</h3>
-      <p>Stratégies SEO/SEA adaptées au marché en RDC, campagnes publicitaires ciblées sur Facebook et Instagram, email marketing et analyse de performance pour maximiser votre visibilité.</p>
-    </div>
-    <div class="iris-service-card iris-reveal">
-      <div class="iris-service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" fill="currentColor"/></svg></div>
-      <h3>Data & Analytics</h3>
-      <p>Tableaux de bord personnalisés, analyses de marché pour la RDC, intelligence artificielle et analyse prédictive pour des décisions éclairées.</p>
-    </div>
-    <div class="iris-service-card iris-reveal">
-      <div class="iris-service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/></svg></div>
-      <h3>Réseaux Sociaux</h3>
-      <p>Gestion de communauté, création de contenu adapté au contexte local, stratégie social media et influence marketing pour engager votre audience.</p>
-    </div>
-    <div class="iris-service-card iris-reveal">
-      <div class="iris-service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/></svg></div>
-      <h3>SEO & Content</h3>
-      <p>Optimisation technique, stratégie de contenu en français et en lingala, rédaction web et netlinking pour dominer les résultats de recherche en RDC.</p>
-    </div>
-    <div class="iris-service-card iris-reveal">
-      <div class="iris-service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/></svg></div>
-      <h3>Cloud & DevOps</h3>
-      <p>Déploiement cloud, CI/CD, infrastructure scalable et sécurité pour des applications robustes et performantes adaptées aux contraintes du réseau en RDC.</p>
-    </div>
-    <div class="iris-service-card iris-reveal">
-      <div class="iris-service-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="currentColor"/></svg></div>
-      <h3>Intégration & API</h3>
-      <p>Connexion de systèmes, développement d'APIs, automatisation de workflows et intégration de solutions tierces (paiement mobile, SMS, etc.).</p>
+    <div class="studio__media">
+      <div class="phone" data-depth="tilt">
+        <div class="phone__screen">
+          <video data-autopreview muted loop playsinline preload="none" poster="images/apercu-presentation-services.jpg" aria-hidden="true" tabindex="-1">
+            <source src="videos/iris-presentation-apercu.mp4" type="video/mp4">
+          </video>
+          <button class="phone__play" type="button" data-video="videos/iris-presentation-services.mp4" data-poster="images/apercu-presentation-services.jpg" data-title="Vidéo de présentation des services IRIS" aria-label="Regarder la vidéo de présentation avec le son, 57 secondes">
+            <span class="phone__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3.5 9.2h3.4L12 5v14l-5.1-4.2H3.5z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 9.5l5 5M21 9.5l-5 5"/></svg></span>
+          </button>
+        </div>
+      </div>
+      <button class="btn btn--outline-light btn--small" type="button" data-video="videos/iris-presentation-services.mp4" data-poster="images/apercu-presentation-services.jpg" data-title="Vidéo de présentation des services IRIS"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10.04-6.4a1 1 0 0 0 0-1.7L9.53 4.75A1 1 0 0 0 8 5.6z"/></svg> Regarder avec le son <span class="btn__meta">0:57</span></button>
     </div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="iris-section" style="text-align: center; background: linear-gradient(135deg, #1a5f9e 0%, #3A9BD8 100%); color: white; border-radius: 24px; margin: 40px auto; max-width: 1100px;">
-  <h2 style="font-size: 32px; font-weight: 600; margin-bottom: 16px;">Besoin d'un service sur mesure ?</h2>
-  <p style="font-size: 18px; opacity: 0.9; max-width: 600px; margin: 0 auto 32px;">Discutons de votre projet. Nous créons des solutions adaptées à vos besoins spécifiques.</p>
-  <a href="contact.html" class="iris-btn-gold">Demander un devis gratuit</a>
+<section class="section">
+  <div class="wrap">
+    <article class="svc" id="sites-web">
+      <div>
+        <h2 class="svc__name">Création de sites web</h2>
+        <p class="svc__lead">Des sites rapides, lisibles sur téléphone et faciles à trouver, pour présenter votre activité et recevoir des demandes.</p>
+        <p class="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg> Paiement après livraison</p>
+      </div>
+      <ul class="checklist">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Site vitrine</strong><span>Votre activité, vos services et vos coordonnées, présentés clairement.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Site e-commerce</strong><span>Votre catalogue en ligne et la prise de commandes.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Site sur mesure</strong><span>Plateformes et applications web pour des besoins spécifiques.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Pensé pour le mobile et pour Google</strong><span>Responsive, rapide sur réseau 3G et 4G, référencement de base inclus.</span></div></li>
+      </ul>
+    </article>
+
+    <article class="svc" id="applications">
+      <div>
+        <h2 class="svc__name">Applications mobiles</h2>
+        <p class="svc__lead">Des applications iOS et Android pour toucher vos clients partout en RDC.</p>
+      </div>
+      <ul class="checklist">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>iOS et Android</strong><span>Applications natives ou multiplateformes.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Paiement mobile intégré</strong><span>M-Pesa, Airtel Money et Orange Money.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Conception et développement</strong><span>De l’interface aux fonctionnalités, adaptés aux usages locaux.</span></div></li>
+      </ul>
+    </article>
+
+    <article class="svc" id="marketing">
+      <div>
+        <h2 class="svc__name">Marketing digital et réseaux sociaux</h2>
+        <p class="svc__lead">Une présence active et suivie, là où vos clients passent leur temps.</p>
+      </div>
+      <ul class="checklist">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Gestion de communauté</strong><span>Animation de vos pages et réponses à vos abonnés.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Création de contenu</strong><span>Publications adaptées au contexte local.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Campagnes publicitaires</strong><span>Facebook et Instagram, ciblées sur votre public.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>E-mailing et suivi des résultats</strong><span>Mesure des performances et marketing d’influence.</span></div></li>
+      </ul>
+    </article>
+
+    <article class="svc" id="design">
+      <div>
+        <h2 class="svc__name">Design UI/UX et identité visuelle</h2>
+        <p class="svc__lead">Des interfaces simples à utiliser et des visuels que l’on reconnaît au premier regard.</p>
+      </div>
+      <ul class="checklist">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Interfaces web et mobiles</strong><span>Pensées pour les usages locaux.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Prototypes et design systems</strong><span>Pour tester avant de développer et garder une cohérence.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Audits d’expérience utilisateur</strong><span>Ce qui freine vos visiteurs, et comment le corriger.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Affiches, catalogues et visuels de marque</strong><span>Pour vos réseaux, vos événements et vos supports imprimés.</span></div></li>
+      </ul>
+    </article>
+
+    <article class="svc" id="seo">
+      <div>
+        <h2 class="svc__name">SEO et contenu</h2>
+        <p class="svc__lead">Être trouvé en premier quand on vous cherche sur Google.</p>
+      </div>
+      <ul class="checklist">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Optimisation technique</strong><span>Vitesse, structure et référencement de votre site.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Contenus en français et en lingala</strong><span>Une stratégie éditoriale pour votre public.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Rédaction web et netlinking</strong><span>Des textes utiles et des liens qui renforcent votre site.</span></div></li>
+      </ul>
+    </article>
+
+    <article class="svc" id="tech">
+      <div>
+        <h2 class="svc__name">Data, cloud et intégrations</h2>
+        <p class="svc__lead">Des outils solides pour décider vite et automatiser ce qui peut l’être.</p>
+      </div>
+      <ul class="checklist">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Data et intelligence artificielle</strong><span>Tableaux de bord, analyses de marché et analyse prédictive.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Cloud et DevOps</strong><span>Déploiement, CI/CD, sécurité, adaptés aux contraintes du réseau en RDC.</span></div></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l4.6 4.6L19.5 6.7"/></svg><div><strong>Intégration et API</strong><span>Connexion de vos systèmes, automatisations, paiement mobile et SMS.</span></div></li>
+      </ul>
+    </article>
+  </div>
 </section>
 
-<a class="whatsapp-float" href="https://wa.me/243962652198" target="_blank" rel="noopener" aria-label="Contacter IRIS sur WhatsApp"><span>◔</span><b>WhatsApp</b></a>
-
-<!-- Footer -->
-<footer class="iris-footer">
-  <div class="iris-footer-logo">
-    <div class="iris-footer-logo-box"><span>I</span></div>
-    <div class="iris-footer-logo-text">IRIS Corporation RDC</div>
+<section class="section section--dark">
+  <div class="wrap finale">
+    <div>
+      <h2 class="finale__title">Un projet en tête ?</h2>
+      <p class="finale__text">Dites-nous ce que vous voulez faire : nous vous proposons la bonne solution et un devis.</p>
+      <div class="actions">
+        <a class="btn btn--whatsapp" href="https://wa.me/243962652198?text=Bonjour%20IRIS%2C%20je%20souhaite%20parler%20de%20mon%20projet." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.69 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg> Écrire sur WhatsApp</a>
+        <a class="btn btn--outline-light" href="contact.html">Demander un devis</a>
+      </div>
+    </div>
   </div>
-  <div class="iris-footer-links">
-    <a href="index.html">Accueil</a>
-    <a href="services.html">Services</a>
-    <a href="promo.html">Promo</a>
-    <a href="portfolio.html">Portfolio</a>
-    <a href="apropos.html">À Propos</a>
-    <a href="contact.html">Contact</a>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <a class="logo" href="index.html" aria-label="IRIS Corporation, accueil"><span class="logo__box" aria-hidden="true">I</span><span class="logo__word" aria-hidden="true">R<span class="logo__i">I<svg class="logo__globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.3" fill="none" stroke="currentColor" stroke-width="2.2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M2.7 12h18.6M12 2.7c2.6 2.6 3.9 5.7 3.9 9.3s-1.3 6.7-3.9 9.3M12 2.7C9.4 5.3 8.1 8.4 8.1 12s1.3 6.7 3.9 9.3"/></svg></span>S<span class="logo__corp">.corp</span></span></a>
+        <p class="footer__tagline">Plus visible. Plus crédible. Plus digital.<br>Agence digitale et studio vidéo à Kinshasa, RDC.</p>
+      </div>
+      <div>
+        <h2 class="footer__heading">Le site</h2>
+        <ul class="footer__list">
+          <li><a href="services.html">Services</a></li><li><a href="studio-video.html">Studio vidéo</a></li><li><a href="portfolio.html">Réalisations</a></li><li><a href="apropos.html">À propos</a></li><li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer__heading">Nous joindre</h2>
+        <ul class="footer__list">
+          <li><a href="https://wa.me/243962652198?text=Bonjour%20IRIS%2C%20je%20souhaite%20parler%20de%20mon%20projet." target="_blank" rel="noopener">WhatsApp : +243 962 652 198</a></li>
+          <li><a href="mailto:iriscorporation13@gmail.com">iriscorporation13@gmail.com</a></li>
+          <li><a href="https://www.tiktok.com/@iriscorporation13" target="_blank" rel="noopener">TikTok : @iriscorporation13</a></li>
+          <li>Boulevard du 30 Juin, Immeuble Kimpoko, 3e niveau, Kinshasa</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 IRIS Corporation RDC. Tous droits réservés.</span><span>iris-corporation.com</span></div>
   </div>
-  <div class="iris-footer-copy">© 2026 IRIS Corporation RDC. Tous droits réservés.</div>
 </footer>
-
-<script>
-  function toggleMobileMenu() {
-    const menu = document.getElementById('mobileMenu');
-    menu.classList.toggle('active');
-  }
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('visible'); } });
-  }, { threshold: 0.1 });
-  document.querySelectorAll('.iris-reveal').forEach(el => observer.observe(el));
-</script>
-
-
-<script>
-(function(){
-  const root=document.documentElement;
-  const progress=document.querySelector('.iris-scroll-progress');
-  const nav=document.querySelector('.iris-nav');
-
-  function onScroll(){
-    const max=document.documentElement.scrollHeight-window.innerHeight;
-    const pct=max>0?(window.scrollY/max)*100:0;
-    if(progress) progress.style.width=pct+'%';
-    if(nav) nav.classList.toggle('scrolled',window.scrollY>18);
-  }
-  onScroll();
-  window.addEventListener('scroll',onScroll,{passive:true});
-
-  window.addEventListener('pointermove',function(e){
-    root.style.setProperty('--mx',e.clientX+'px');
-    root.style.setProperty('--my',e.clientY+'px');
-  },{passive:true});
-
-  document.querySelectorAll('.iris-service-card,.why-card,.iris-portfolio-card').forEach(function(card){
-    card.addEventListener('pointermove',function(e){
-      if(window.matchMedia('(max-width: 768px)').matches) return;
-      const r=card.getBoundingClientRect();
-      const x=(e.clientX-r.left)/r.width-.5;
-      const y=(e.clientY-r.top)/r.height-.5;
-      card.style.transform='translateY(-8px) perspective(900px) rotateX('+(-y*2.2)+'deg) rotateY('+(x*2.2)+'deg)';
-    });
-    card.addEventListener('pointerleave',function(){
-      card.style.transform='';
-    });
-  });
-})();
-</script>
-
-
-<script>
-(()=> {
- const body=document.body;
- const progress=document.createElement('div'); progress.className='iris-progress'; body.appendChild(progress);
- const cursor=document.createElement('div'); cursor.className='iris-cursor'; body.appendChild(cursor);
- const dot=document.createElement('div'); dot.className='iris-cursor-dot'; body.appendChild(dot);
- body.classList.add('iris-ready');
-
- let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my;
- addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
- function tick(){
-   cx += (mx-cx)*.16; cy += (my-cy)*.16;
-   cursor.style.left=cx+'px'; cursor.style.top=cy+'px';
-   dot.style.left=mx+'px'; dot.style.top=my+'px';
-   requestAnimationFrame(tick);
- }
- tick();
-
- function updateProgress(){
-   const h=document.documentElement, max=h.scrollHeight-innerHeight;
-   progress.style.width=(max>0?(scrollY/max*100):0)+'%';
- }
- addEventListener('scroll',updateProgress,{passive:true}); updateProgress();
-
- const io=new IntersectionObserver(es=>es.forEach(e=>{
-   if(e.isIntersecting){e.target.classList.add('iris-visible');io.unobserve(e.target)}
- }),{threshold:.12});
- document.querySelectorAll('section,article,.card,.service-card,.portfolio-item,.project-card,.feature,.hero-content,.hero-image').forEach((el,i)=>{
-   el.classList.add('iris-reveal');
-   el.style.transitionDelay=Math.min(i*35,280)+'ms';
-   io.observe(el);
- });
-
- document.querySelectorAll('a,button,[role="button"]').forEach(el=>{
-   el.addEventListener('mouseenter',()=>{cursor.style.transform='translate(-50%,-50%) scale(1.65)';cursor.style.borderColor='rgba(255,255,255,.85)'});
-   el.addEventListener('mouseleave',()=>{cursor.style.transform='translate(-50%,-50%) scale(1)';cursor.style.borderColor='rgba(255,255,255,.55)'});
- });
-
- document.querySelectorAll('.iris-magnetic').forEach(el=>{
-   el.addEventListener('mousemove',e=>{
-     const r=el.getBoundingClientRect(),x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;
-     el.style.transform=`translate(${x*10}px,${y*10}px)`;
-   });
-   el.addEventListener('mouseleave',()=>el.style.transform='');
- });
-})();
-</script>
-
+<a class="wa-float" href="https://wa.me/243962652198?text=Bonjour%20IRIS%2C%20je%20souhaite%20parler%20de%20mon%20projet." target="_blank" rel="noopener" aria-label="Écrire à IRIS sur WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.69 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg><span>WhatsApp</span></a>
+<dialog class="video-modal" data-video-modal aria-label="Vidéo">
+  <div class="video-modal__frame">
+    <button class="video-modal__close" type="button" data-close aria-label="Fermer la vidéo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <video controls playsinline preload="none"></video>
+  </div>
+</dialog>
+<script src="main.js" defer></script>
 </body>
 </html>
